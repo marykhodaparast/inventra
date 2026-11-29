@@ -74,7 +74,7 @@ The application is deployed and publicly accessible.
 
 ### Search and Dashboard
 
-- Full-text search
+- Search across inventories and items
 - Latest inventories
 - Popular inventories
 - Tag-based inventory discovery
@@ -247,10 +247,7 @@ bin/rails test
 - [x] Test discussion likes and production UI
 - [x] Prepare project documentation
 - [x] Complete the final project review
-
-### Upcoming
-
-- [ ] Presentation preparation
+- [x] Presentation preparation
 
 ## Author
 
